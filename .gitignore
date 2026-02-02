@@ -1,0 +1,13 @@
+node_modules
+.env
+coverage
+coverage.json
+typechain
+typechain-types
+artifacts
+cache
+test-results
+hardhat.config.js
+hardhat.config.ts.build
+dist
+out
